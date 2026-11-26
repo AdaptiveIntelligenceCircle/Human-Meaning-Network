@@ -1,4 +1,4 @@
-# Human-Meaning-Network
+<!-- # Human-Meaning-Network
 The second mission after intergration. 
 
 <p align="center">
@@ -86,4 +86,126 @@ HMN doesn't "create" purpose (it can't be forced), but rather creates a space fo
 
 GNU PUBLIC LICENSE (see on **License**)
 
+ -->
 
+# Human-Meaning-Network
+
+**Exploring spaces for human reflection, agency, and meaning in relation to adaptive ethical infrastructure.**
+
+> This is not a social network.  
+> This is not a wellness or psychology product.  
+> This is not a claim that meaning can be engineered or delivered.  
+> This is a careful, early exploration of how meaning-related concerns might sit alongside AIC’s technical and governance work.
+
+**Status:** Early conceptual and design exploration (updated November 2026)  
+**Parent project:** [Adaptive Intelligence Circle](https://github.com/AdaptiveIntelligenceCircle)  
+**Related:** Ethical Kernel, Parallel TestNet (Phase 0), AIC-DPG-Alignment, Human agency principles
+
+<p align="center">
+  <img src="assets/HumanMeaningNetwork.png" alt="AIC Logo" width="1024" length = "1024"/>
+</p>
+
+<p align="center">
+  <strong> Human Meaning Network </strong><br>
+  Decentralized nodes • Ethical scaling • Planetary readiness
+</p>
+
+---
+
+## Purpose
+
+Human-Meaning-Network (HMN) exists to hold a set of questions that technical infrastructure alone cannot answer:
+
+- What happens to human purpose and orientation when coordination and automation become more capable?
+- How can systems avoid becoming new sources of manipulation, dopamine capture, or hollowed-out “meaning products”?
+- How might spaces for genuine reflection and human judgment be protected rather than optimized away?
+- How does the idea of “human meaning” relate to Ethical-from-kernel, NeedHuman patterns, and Non-Capture?
+
+It is intentionally modest. It does not promise to solve existential questions.
+
+---
+
+## Core Orientation
+
+| Principle              | Meaning in this context                                      |
+|------------------------|--------------------------------------------------------------|
+| Human agency           | Meaning-related processes should not replace or hollow out human judgment |
+| Non-capture            | Avoid designs that make “meaning” a controllable or monetizable surface |
+| Under-claim            | Refuse predictive claims about psychological or civilizational impact |
+| Ethical-from-kernel    | High-stakes meaning-related mechanisms (if any) remain subject to careful constraints |
+| Third Path             | Resist both pure commercial capture and pure state instrumentalization of meaning |
+| Complement, not replace| HMN is secondary to and dependent on the integrity of core AIC work (especially TestNet and ethical evaluation) |
+
+---
+
+## What this repository is
+
+- A place to document design questions, tensions, and constraints around human meaning and agency
+- An attempt to keep “meaning” from being reduced to engagement metrics, therapy-as-product, or ideological capture
+- Supporting material that sits alongside (not above) Parallel TestNet and Ethical Kernel development
+
+## What this repository is not
+
+- A product, app, or network ready for users
+- A claim that AIC has solved or will solve the problem of human meaning
+- A replacement for philosophy, community, therapy, or lived human relationships
+- A growth or engagement project
+- A prediction engine about post-scarcity society or mental health outcomes
+
+---
+
+## Relationship to AIC
+
+HMN is understood as a complementary concern, not a parallel product line.
+
+Progress here is secondary to:
+- Stability and learning from Parallel TestNet Phase 0
+- Clarity of Ethical Kernel and human-gating patterns
+- Maintenance of under-claim and Non-Capture discipline across the organization
+
+Any future prototypes or experiments must remain clearly marked as exploratory and must not expand claims beyond evidence.
+
+---
+
+## Current Status (November 2026)
+
+- The repository remains primarily conceptual and architectural in nature.
+- No claim is made that core components are implemented, tested at scale, or ready for reliance.
+- Documentation of questions, risks, and boundaries is currently more important than feature expansion.
+
+---
+
+## Structure (high-level)
+
+```text
+Human-Meaning-Network/
+├── README.md
+├── LICENSE
+├── Code_of_Conduct.md
+├── Contributing.md
+├── Security.md
+├── Ethical_Disclosure.md
+├── Risk_register.md
+├── Threat_model.md
+├── Failure_case.md
+├── core/                 # Conceptual and ethical foundations
+├── governance/           # Notes on non-capture and stewardship
+├── prototype/            # Early / illustrative experiments only
+└── tests/
+``` 
+
+## License 
+**GNU General Public License v3.0 (see LICENSE)**.Additional notes on ethical use may appear in **supplement_license.md** and related policy documents.
+
+## Contributing 
+See [Contributing.md]. We welcome careful contributions that improve clarity of questions, risks, and boundaries.
+
+We do not seek rapid expansion, user growth, or productionization pressure in this repository.
+
+---- 
+
+**Adaptive Intelligence Circle**
+
+> Independent ethical coordination infrastructure — from Global South outward.
+
+> Third Path. Ethical-from-kernel. Under-claim. Non-capture. Human agency.
